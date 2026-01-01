@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specialized Services | Pétros Biokinetics</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: '#a7b5a2',
+                        sageDark: '#8e9d89',
+                        warmBeige: '#f5f0e8',
+                        skyLight: '#e0f2fe',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(245, 240, 232, 0.5), rgba(245, 240, 232, 0.8)), 
+                        url('https://res.cloudinary.com/karlifunk/image/upload/v1766690414/pexels-creative-vix-9754_te66xu.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .hover-glow:hover {
+            box-shadow: 0 0 30px rgba(167, 181, 162, 0.25);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-warmBeige text-slate-800 font-sans selection:bg-sage/30">
+
+    <!-- Navigation -->
+    <header class="fixed top-0 w-full z-50 px-4 py-4">
+        <nav class="max-w-7xl mx-auto glass rounded-2xl px-6 py-3 flex items-center justify-between shadow-sm">
+            <div class="flex items-center">
+                <a href="index.html">
+                    <img src="./public/logo.png" alt="Pétros Biokinetics" class="h-10 md:h-14 w-auto">
+                </a>
+            </div>
+            
+            <div class="hidden lg:flex items-center space-x-8 text-sm font-medium tracking-wide text-slate-600">
+                <a href="index.html" class="hover:text-sage transition-colors">Home</a>
+                <a href="what-is-biokinetics.html" class="hover:text-sage transition-colors">What is Biokinetics?</a>
+                <a href="conditions.html" class="hover:text-sage transition-colors">Conditions We Treat</a>
+                <a href="specialized.html" class="text-sage font-bold">Specialized Services</a>
+                <a href="pricing.html" class="hover:text-sage transition-colors">Pricing</a>
+                <a href="about.html" class="hover:text-sage transition-colors">About</a>
+                <a href="contact.html" class="hover:text-sage transition-colors">Contact</a>
+                <a href="faq.html" class="hover:text-sage transition-colors">FAQ</a>
+
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="booking.html" class="hidden sm:block bg-sage text-white px-6 py-2.5 rounded-xl text-sm font-semibold hover:bg-sageDark transition-all shadow-md">
+                    Book Now
+                </a>
+                <button id="menu-btn" class="md:hidden text-slate-600 p-1">
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-20 left-4 right-4 glass rounded-2xl p-6 shadow-xl flex flex-col space-y-4 text-center font-medium animate-in fade-in slide-in-from-top-4 duration-300">
+            <a href="index.html" class="py-2 border-b border-sage/10">Home</a>
+            <a href="what-is-biokinetics.html" class="py-2 border-b border-sage/10">What is Biokinetics?</a>
+            <a href="conditions.html" class="py-2 border-b border-sage/10">Conditions we Treat</a>
+            <a href="specialized.html" class="py-2 border-b border-sage/10 text-sage font-bold">Specialized Services</a>
+            <a href="pricing.html" class="py-2 border-b border-sage/10">Pricing</a>
+            <a href="about.html" class="py-2 border-b border-sage/10">About</a>
+            <a href="contact.html" class="py-2">Contact</a>
+            <a href="faq.html" class="py-2 border-b border-sage/10">FAQ</a>
+            <a href="contact.html" class="bg-sage text-white py-3 rounded-xl mt-2">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+<section class="relative min-h-[55vh] flex items-center justify-center pt-32 pb-20 px-6 hero-bg">
+        <div class="relative z-10 max-w-4xl text-center" data-aos="fade-up">
+            <h1 class="font-serif text-4xl md:text-6xl text-slate-900 leading-tight mb-6">
+                Specialized Services
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed font-light">
+                Advanced biokinetics care for complex and specific needs, providing clinical excellence with a human touch.
+            </p>
+        </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="py-16 px-6 bg-white/40">
+        <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+            <p class="text-slate-700 text-lg leading-relaxed font-light">
+                At Pétros Biokinetics, we understand that every body tells a unique story. Our specialized services are designed to meet you exactly where you are in your journey—whether you're recovering from a major surgery, managing a chronic condition, or seeking personalized support for long-term wellness. We're here to guide you with compassion, expertise, and individualized care.
+            </p>
+        </div>
+    </section>
+
+    <!-- Clinical Specialties -->
+    <section class="py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="font-serif text-3xl md:text-4xl text-slate-900 mb-4">Clinical Specialties</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto font-light">
+                    Expert rehabilitation for complex medical conditions requiring specialized attention
+                </p>
+            </div>
+
+            <!-- This grid container holds all 6 cards together -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- 1. Neurological Rehabilitation -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500 group" data-aos="fade-up">
+                    <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage transition-colors">
+                        <i data-lucide="brain" class="w-7 h-7 text-sage group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">Neurological Rehabilitation</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-4">Vital support for stroke recovery, Parkinson's disease, and multiple sclerosis through neuro-plasticity focused movement therapy.</p>
+                    <div class="pt-4 border-t border-slate-100">
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-2">Best For</p>
+                        <p class="text-sm text-slate-600">Post-stroke recovery, MS management, Parkinson's support</p>
+                    </div>
+                </div>
+
+                <!-- 2. Aquatherapy -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500 group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage transition-colors">
+                        <i data-lucide="droplets" class="w-7 h-7 text-sage group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">Aquatherapy</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-4">Low-impact exercise in water to manage severe joint pain, improve mobility, and facilitate gentle, weightless rehabilitation.</p>
+                    <div class="pt-4 border-t border-slate-100">
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-2">Best For</p>
+                        <p class="text-sm text-slate-600">Arthritis, joint pain, post-injury gentle recovery</p>
+                    </div>
+                </div>
+
+                <!-- 3. Orthopedic Post-Op Care -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage transition-colors">
+                        <i data-lucide="scissors" class="w-7 h-7 text-sage group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">Orthopedic Post-Op Care</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-4">Advanced clinical rehabilitation following joint replacements, ligament repairs, and other complex surgeries to restore function.</p>
+                    <div class="pt-4 border-t border-slate-100">
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-2">Best For</p>
+                        <p class="text-sm text-slate-600">Hip/knee replacements, ACL repairs, shoulder surgery</p>
+                    </div>
+                </div>
+
+                <!-- 4. Chronic Fatigue Management -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500 group" data-aos="fade-up">
+                    <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage transition-colors">
+                        <i data-lucide="sparkles" class="w-7 h-7 text-sage group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">Fatigue Management</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-4">Gentle, progressive programs designed to improve energy levels, reduce pain, and manage Chronic Fatigue and Fibromyalgia symptoms.</p>
+                    <div class="pt-4 border-t border-slate-100">
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-2">Best For</p>
+                        <p class="text-sm text-slate-600">CFS/ME, Fibromyalgia, chronic pain syndromes</p>
+                    </div>
+                </div>
+
+                <!-- 5. Women's Health & Wellness -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500 group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage transition-colors">
+                        <i data-lucide="flower-2" class="w-7 h-7 text-sage group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">Women's Health</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-4">Specialized movement therapy for pelvic floor health, prenatal and postpartum recovery, and managing osteoporosis or menopausal symptoms.</p>
+                    <div class="pt-4 border-t border-slate-100">
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-2">Best For</p>
+                        <p class="text-sm text-slate-600">Prenatal/Postpartum, Pelvic Health, Osteoporosis</p>
+                    </div>
+                </div>
+
+                <!-- 6. Sports Performance & Injury Prevention -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage transition-colors">
+                        <i data-lucide="activity" class="w-7 h-7 text-sage group-hover:text-white"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">Sports Performance</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-4">Advanced biomechanical analysis and targeted conditioning to optimize athletic performance and reduce the risk of recurring injuries.</p>
+                    <div class="pt-4 border-t border-slate-100">
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-2">Best For</p>
+                        <p class="text-sm text-slate-600">Athletes, recurring sports injuries, performance goals</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Session Types -->
+    <section class="py-16 px-6 bg-skyLight/20">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="font-serif text-3xl md:text-4xl text-slate-900 mb-4">Choose Your Journey</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto font-light">
+                    Flexible options designed around your schedule, comfort level, and recovery goals
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- One-on-One -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500" data-aos="fade-up">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="user" class="w-7 h-7 text-sage"></i>
+                        </div>
+                        </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">One-on-One Sessions</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-6">Complete privacy and undivided attention. Perfect for complex conditions requiring detailed monitoring and customized programs.</p>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>100% personalized attention</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>Flexible scheduling</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>Rapid progress tracking</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block text-center px-6 py-3 bg-sage text-white rounded-xl font-medium hover:bg-sageDark transition-all">
+                        Book Private Session
+                    </a>
+                </div>
+
+                <!-- Group Classes -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="users" class="w-7 h-7 text-sage"></i>
+                        </div>
+                        <span class="text-xs bg-sage/10 text-sage px-3 py-1 rounded-full font-medium">Most Popular</span>
+                    </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">Group Classes</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-6">Small therapeutic groups (max 6 people) combining community support with expert guidance. Great for motivation and accountability.</p>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>Community support</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>Cost-effective option</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>Individual modifications</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block text-center px-6 py-3 border border-sage text-sage rounded-xl font-medium hover:bg-sage/5 transition-all">
+                        Join a Class
+                    </a>
+                </div>
+
+                <!-- Virtual Consultations -->
+                <div class="glass p-10 rounded-[2.5rem] hover-glow transition-all duration-500" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-start justify-between mb-6">
+                        <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center">
+                            <i data-lucide="video" class="w-7 h-7 text-sage"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-serif text-2xl mb-3 text-slate-900">Virtual Consultations</h3>
+                    <p class="text-slate-500 font-light leading-relaxed text-sm mb-6">Professional guidance from anywhere in Namibia. Ideal for check-ins, program reviews, and remote exercise coaching.</p>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>No travel required</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>Convenient scheduling</span>
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-slate-600">
+                            <i data-lucide="check" class="w-4 h-4 text-sage flex-shrink-0 mt-1"></i>
+                            <span>Perfect for follow-ups</span>
+                        </li>
+                    </ul>
+                    <a href="contact.html" class="block text-center px-6 py-3 border border-sage text-sage rounded-xl font-medium hover:bg-sage/5 transition-all">
+                        Book Virtual Session
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What to Expect Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-serif text-3xl md:text-4xl text-slate-900 mb-4">What to Expect</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto font-light">
+                    Your journey with us is carefully designed for your comfort and success
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-up">
+                    <div class="w-16 h-16 bg-sage/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-serif text-sage">1</span>
+                    </div>
+                    <h4 class="font-serif text-lg mb-2">Initial Consultation</h4>
+                    <p class="text-sm text-slate-500 font-light">We listen to your story, understand your challenges, and discuss your goals in a welcoming, judgment-free space.</p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-sage/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-serif text-sage">2</span>
+                    </div>
+                    <h4 class="font-serif text-lg mb-2">Clinical Assessment</h4>
+                    <p class="text-sm text-slate-500 font-light">Comprehensive evaluation of your movement patterns, strength, and functional capacity—no guesswork, just science.</p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-sage/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-serif text-sage">3</span>
+                    </div>
+                    <h4 class="font-serif text-lg mb-2">Custom Program</h4>
+                    <p class="text-sm text-slate-500 font-light">A personalized exercise prescription designed specifically for your condition, capabilities, and lifestyle.</p>
+                </div>
+
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-sage/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-serif text-sage">4</span>
+                    </div>
+                    <h4 class="font-serif text-lg mb-2">Ongoing Support</h4>
+                    <p class="text-sm text-slate-500 font-light">Regular check-ins, program adjustments, and continuous guidance to ensure sustainable progress and lasting results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcoming CTA Section -->
+    <section class="py-24 px-6 bg-white/40">
+        <div class="max-w-4xl mx-auto glass p-12 md:p-20 rounded-[3rem] text-center" data-aos="zoom-in">
+            <h2 class="font-serif text-3xl md:text-5xl text-slate-900 mb-6 leading-tight">Ready to start your journey?</h2>
+            <p class="text-slate-600 mb-10 text-lg font-light max-w-2xl mx-auto">
+                Whether you're dealing with a complex condition or seeking personalized care, we're here to support you every step of the way. Your recovery is our priority.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="px-10 py-4 bg-sage text-white rounded-2xl font-semibold shadow-lg hover:bg-sageDark transition-all">
+                    Book an Assessment
+                </a>
+                <a href="pricing.html" class="px-10 py-4 border border-sage/30 text-slate-700 rounded-2xl font-semibold hover:bg-white transition-all">
+                    View Pricing Options
+                </a>
+            </div>
+            <p class="text-sm text-slate-500 mt-6 font-light">Questions? <a href="faq.html" class="text-sage hover:underline">Visit our FAQ</a> or call us at <a href="tel:+264816835055" class="text-sage hover:underline">+264 81 683 5055</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-white border-t border-slate-100 pt-24 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Branding -->
+                <div class="lg:col-span-1">
+                    <img src="./public/logo.png" alt="Pétros Biokinetics" class="h-14 mb-6">
+                    <p class="text-slate-500 font-light text-sm leading-relaxed mb-6">
+                        Pétros Biokinetics specializes in movement, health, and functional rehabilitation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a 
+                            href="https://www.facebook.com/profile.php?id=61570341071678"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                             class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                            >
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                            </a>
+                        <a 
+                        href="https://www.instagram.com/petrosbiokinetics?igsh=M3U0emRpaTBlcXRw"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                         class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                        >
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a
+                        href="https://wa.me/264816835055?text=Hello%20I'd%20like%20to%20book%20an%20appointment%20with%20Petros%20Biokinetics."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Chat with us on WhatsApp"
+                         class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                        >
+                         <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h4 class="font-serif text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-500 text-sm font-light">
+                        <li><a href="index.html" class="hover:text-sage transition-colors">Home</a></li>
+                        <li><a href="what-is-biokinetics.html" class="hover:text-sage transition-colors">What is Biokinetics?</a></li>
+                        <li><a href="conditions.html" class="hover:text-sage transition-colors">Conditions We Treat</a></li>
+                        <li><a href="pricing.html" class="hover:text-sage transition-colors">Pricing</a></li>
+                        <li><a href="faq.html" class="hover:text-sage transition-colors">FAQs</a></li>
+                        <li><a href="about.html" class="hover:text-sage transition-colors">About</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-serif text-lg mb-6">Get In Touch</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a 
+                                    href="https://www.google.com/maps/search/?api=1&query=Dr.+102+Libertina+Amathila+Avenue+Kramersdorf+Swakopmund+Namibia" 
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-slate-500 font-light text-sm hover:text-sage transition-colors"
+                                >
+                                    Dr. 102 Libertina Amathila Avenue,<br>
+                                    Kramersdorf, Swakopmund, Namibia
+                                </a>
+                            </div>
+                            <div class="flex gap-4">
+                                <i data-lucide="phone" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a href="tel:+264816835055" class="text-slate-500 font-light text-sm hover:text-sage transition-colors">+264 (0)81 683 5055</a>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <i data-lucide="mail" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a href="mailto:petrosbiokinetics@gmail.com" class="text-slate-500 font-light text-sm hover:text-sage transition-colors">petrosbiokinetics@gmail.com</a>
+                            </div>
+                            <div class="flex gap-4">
+                                <i data-lucide="clock" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <p class="text-slate-500 font-light text-sm">Mon — Fri: 06:00 – 18:00
+                                    <br>Closed between 12:00 – 13:00
+                                    <br>Sat: Closed
+                                    <br>Sun: Closed
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ... existing footer content ... -->
+
+
+                 <div class="pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-xs uppercase tracking-widest">&copy; 2024 Pétros Biokinetics. All Rights Reserved.</p>
+                <div class="flex gap-6 text-xs uppercase tracking-widest text-slate-400 font-medium">
+                    <a href="privacy.html" class="hover:text-sage transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-sage transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, easing: 'ease-out-quad' });
+        lucide.createIcons();
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        
+        // Close mobile menu when clicking on a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

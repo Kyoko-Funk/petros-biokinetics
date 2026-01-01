@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | Pétros Biokinetics</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: '#a7b5a2',
+                        sageDark: '#8e9d89',
+                        warmBeige: '#f5f0e8',
+                        skyLight: '#e0f2fe',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(245, 240, 232, 0.5), rgba(245, 240, 232, 0.8)), 
+                        url('https://res.cloudinary.com/karlifunk/image/upload/v1766690414/pexels-creative-vix-9754_te66xu.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-warmBeige text-slate-800 font-sans selection:bg-sage/30">
+
+    <!-- Navigation -->
+    <header class="fixed top-0 w-full z-50 px-4 py-4">
+        <nav class="max-w-7xl mx-auto glass rounded-2xl px-6 py-3 flex items-center justify-between shadow-sm">
+            <div class="flex items-center">
+                <a href="index.html">
+                    <img src="./public/logo.png" alt="Pétros Biokinetics" class="h-10 md:h-14 w-auto">
+                </a>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide text-slate-600">
+                <a href="index.html" class="hover:text-sage transition-colors">Home</a>
+                <a href="what-is-biokinetics.html" class="hover:text-sage transition-colors">What is Biokinetics?</a>
+                <a href="conditions.html" class="hover:text-sage transition-colors">Conditions We Treat</a>
+                <a href="specialized.html" class="hover:text-sage transition-colors">Specialized Services</a>
+                <a href="items-of-service.html" class="hover:text-sage transition-colors">Pricing</a>
+                <a href="about.html" class="hover:text-sage transition-colors">About</a>
+                <a href="contact.html" class="text-sage font-bold">Contact</a>
+                <a href="faq.html" class="hover:text-sage transition-colors">FAQ</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="booking.html" class="hidden sm:block bg-sage text-white px-6 py-2.5 rounded-xl text-sm font-semibold hover:bg-sageDark transition-all shadow-md">
+                    Book Now
+                </a>
+                <button id="menu-btn" class="md:hidden text-slate-600 p-1">
+                    <i data-lucide="menu" class="w-7 h-7"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-4 right-4 glass rounded-2xl p-6 shadow-xl flex flex-col space-y-4 text-center font-medium animate-in fade-in slide-in-from-top-4 duration-300">
+            <a href="index.html" class="py-2 border-b border-sage/10">Home</a>
+            <a href="what-is-biokinetics.html" class="py-2 border-b border-sage/10">What is Biokinetics?</a>
+            <a href="conditions.html" class="py-2 border-b border-sage/10">Conditions We Treat</a>
+            <a href="specialized.html" class="py-2 border-b border-sage/10">Specialized Services</a>
+            <a href="items-of-service.html" class="py-2 border-b border-sage/10">Pricing</a>
+            <a href="about.html" class="py-2 border-b border-sage/10">About</a>
+            <a href="contact.html" class="py-2 text-sage font-bold">Contact</a>
+            <a href="faq.html" class="py-2 border-b border-sage/10">FAQ</a>
+            <a href="booking.html" class="bg-sage text-white py-3 rounded-xl mt-2">Book Now</a>
+        </div>
+    </header>
+        <!-- Hero Section -->
+    <section class="relative min-h-[55vh flex items-center justify-center pt-32 pb-20 px-6 hero-bg">
+        <div class="relative z-10 max-w-4xl text-center" data-aos="fade-up" data-aos-duration="1000">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-white/50 border border-white/20 text-[10px] font-bold uppercase tracking-[0.2em] text-sageDark mb-6">Let's Connect</span>
+            <h1 class="font-serif text-4xl md:text-6xl text-slate-900 leading-tight mb-6">
+                Get In <span class="italic text-sageDark">Touch</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed font-light">
+                We're here to help you start your journey to pain-free movement. Reach out via the form below or our direct channels.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Contact Details -->
+                <div data-aos="fade-right">
+                    <h2 class="font-serif text-3xl md:text-4xl text-slate-900 mb-8 leading-tight">Visit Our <span class="italic text-sageDark">Swakopmund</span> Studio</h2>
+                    
+                    <div class="space-y-8 mb-12">
+                        <!-- Address -->
+                        <div class="flex gap-5 group">
+                            <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-sage group-hover:text-white transition-all duration-500">
+                                <i data-lucide="map-pin" class="w-6 h-6 text-sage group-hover:text-white"></i>
+                            </div>
+                            <div>
+                                <p class="font-serif text-xl text-slate-900 mb-1">Our Location</p>
+                                <a 
+                                    href="https://www.google.com/maps/search/?api=1&query=Dr.+102+Libertina+Amathila+Avenue+Kramersdorf+Swakopmund+Namibia" 
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-slate-600 font-light hover:text-sage transition-colors leading-relaxed"
+                                >
+                                    Dr. 102 Libertina Amathila Avenue<br>
+                                    Kramersdorf, Swakopmund, Namibia
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex gap-5 group">
+                            <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-sage group-hover:text-white transition-all duration-500">
+                                <i data-lucide="phone" class="w-6 h-6 text-sage group-hover:text-white"></i>
+                            </div>
+                            <div>
+                                <p class="font-serif text-xl text-slate-900 mb-1">Direct Call</p>
+                                <a href="tel:+264816835055" class="text-slate-600 font-light hover:text-sage transition-colors">
+                                    +264 (0)81 683 5055
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Operating Hours -->
+                        <div class="flex gap-5 group">
+                            <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="clock" class="w-6 h-6 text-sage"></i>
+                            </div>
+                            <div>
+                                <p class="font-serif text-xl text-slate-900 mb-1">Practice Hours</p>
+                                <p class="text-slate-600 font-light leading-relaxed">
+                                    Mon — Fri: 06:00 – 18:00<br>
+                                    <span class="text-xs uppercase tracking-widest text-slate-400">Closed 12:00 – 13:00 daily</span>
+                                    <br><span class="text-xs uppercase tracking-widest text-slate-400">Closed on Saturday</span></p>
+                                    <span class="text-xs uppercase tracking-widest text-slate-400">Closed on Sunday</span>
+
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Presence -->
+                    <div class="pt-8 border-t border-slate-200">
+                        <p class="font-medium text-slate-900 mb-6">Join our community</p>
+                        <div class="flex gap-4">
+                            <a href="https://www.facebook.com/profile.php?id=61570341071678" target="_blank" class="w-12 h-12 rounded-xl bg-white shadow-sm flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all duration-300">
+                                <i data-lucide="facebook" class="w-5 h-5"></i>
+                            </a>
+                            <a href="https://www.instagram.com/petrosbiokinetics" target="_blank" class="w-12 h-12 rounded-xl bg-white shadow-sm flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all duration-300">
+                                <i data-lucide="instagram" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Card -->
+                <div data-aos="fade-left">
+                    <div class="glass p-10 md:p-12 rounded-[3rem] shadow-xl">
+                        <h3 class="font-serif text-2xl mb-8 text-slate-900">Send an Inquiry</h3>
+                        
+                        <form class="space-y-6" id="contactForm">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-3 ml-1">Full Name *</label>
+                                    <input type="text" id="name" required class="w-full px-5 py-4 rounded-2xl border border-slate-100 bg-white focus:border-sage focus:outline-none focus:ring-4 focus:ring-sage/5 transition-all" placeholder="John Doe">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-3 ml-1">WhatsApp / Phone *</label>
+                                    <input type="tel" id="phone" required class="w-full px-5 py-4 rounded-2xl border border-slate-100 bg-white focus:border-sage focus:outline-none focus:ring-4 focus:ring-sage/5 transition-all" placeholder="+264 ...">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="email" class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-3 ml-1">Email Address *</label>
+                                <input type="email" id="email" required class="w-full px-5 py-4 rounded-2xl border border-slate-100 bg-white focus:border-sage focus:outline-none focus:ring-4 focus:ring-sage/5 transition-all" placeholder="hello@example.com">
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-3 ml-1">Your Message *</label>
+                                <textarea id="message" required rows="5" class="w-full px-5 py-4 rounded-2xl border border-slate-100 bg-white focus:border-sage focus:outline-none focus:ring-4 focus:ring-sage/5 transition-all resize-none" placeholder="How can we help you?"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full px-8 py-5 bg-sage text-white rounded-2xl font-bold hover:bg-sageDark transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-3 group">
+                                <span>Submit via WhatsApp</span>
+                                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                            </button>
+                            
+                            <p class="text-center text-[10px] text-slate-400 uppercase tracking-widest">
+                                Your privacy is handled with medical confidentiality.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+        <!-- Map Section -->
+    <section class="py-16 px-6 bg-white/20">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10" data-aos="fade-up">
+                <h2 class="font-serif text-3xl text-slate-900 mb-3">Find Us in Swakopmund</h2>
+                <div class="w-12 h-1 bg-sage mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="glass rounded-[3rem] overflow-hidden shadow-2xl h-[450px]" data-aos="zoom-in">
+                <!-- Replace the src below with your actual Google Maps embed link if needed -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3693.456!2d14.528!3d-22.678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDQwJzQ0LjAiUyAxNMKwMzEnNDAuOCJF!5e0!3m2!1sen!2sna!4v123456789" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                ></iframe>
+            </div>
+        </div>
+    </section>
+
+   <!-- Footer -->
+    <footer id="contact" class="bg-white border-t border-slate-100 pt-24 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Branding -->
+                <div class="lg:col-span-1">
+                    <img src="./public/logo.png" alt="Pétros Biokinetics" class="h-14 mb-6">
+                    <p class="text-slate-500 font-light text-sm leading-relaxed mb-6">
+                        Pétros Biokinetics specializes in movement, health, and functional rehabilitation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a 
+                            href="https://www.facebook.com/profile.php?id=61570341071678"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                             class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                            >
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                            </a>
+                        <a 
+                        href="https://www.instagram.com/petrosbiokinetics?igsh=M3U0emRpaTBlcXRw"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                         class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                        >
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a
+                        href="https://wa.me/264816835055?text=Hello%20I'd%20like%20to%20book%20an%20appointment%20with%20Petros%20Biokinetics."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Chat with us on WhatsApp"
+                         class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                        >
+                         <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h4 class="font-serif text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-500 text-sm font-light">
+                        <li><a href="index.html" class="hover:text-sage transition-colors">Home</a></li>
+                        <li><a href="what-is-biokinetics.html" class="hover:text-sage transition-colors">What is Biokinetics?</a></li>
+                        <li><a href="conditions.html" class="hover:text-sage transition-colors">Conditions We Treat</a></li>
+                        <li><a href="pricing.html" class="hover:text-sage transition-colors">Pricing</a></li>
+                        <li><a href="faq.html" class="hover:text-sage transition-colors">FAQs</a></li>
+                        <li><a href="about.html" class="hover:text-sage transition-colors">About</a></li>
+                    </ul>
+                </div>
+
+            <!-- Contact Info -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-serif text-lg mb-6">Get In Touch</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a 
+                                    href="https://www.google.com/maps/search/?api=1&query=Dr.+102+Libertina+Amathila+Avenue+Kramersdorf+Swakopmund+Namibia" 
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-slate-500 font-light text-sm hover:text-sage transition-colors"
+                                >
+                                    Dr. 102 Libertina Amathila Avenue,<br>
+                                    Kramersdorf, Swakopmund, Namibia
+                                </a>
+                            </div>
+                            <div class="flex gap-4">
+                                <i data-lucide="phone" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a href="tel:+264816835055" class="text-slate-500 font-light text-sm hover:text-sage transition-colors">+264 (0)81 683 5055</a>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <i data-lucide="mail" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a href="mailto:petrosbiokinetics@gmail.com" class="text-slate-500 font-light text-sm hover:text-sage transition-colors">petrosbiokinetics@gmail.com</a>
+                            </div>
+                            <div class="flex gap-4">
+                                <i data-lucide="clock" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <p class="text-slate-500 font-light text-sm">Mon — Fri: 06:00 – 18:00
+                                    <br>Closed between 12:00 – 13:00
+                                    <br>Sat: Closed
+                                    <br>Sun: Closed
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+                 <div class="pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-xs uppercase tracking-widest">&copy; 2024 Pétros Biokinetics. All Rights Reserved.</p>
+                <div class="flex gap-6 text-xs uppercase tracking-widest text-slate-400 font-medium">
+                    <a href="privacy.html" class="hover:text-sage transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-sage transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // 1. Initialize Libraries
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-out-quint'
+        });
+        lucide.createIcons();
+
+        // 2. Mobile Menu Toggle Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // 3. Fixed WhatsApp Form Logic
+        // This version only looks for fields that exist in Part 2 HTML
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            // Format the message with URL-safe encoding and professional styling
+            const whatsappMessage = 
+                `👋 *Website Contact Inquiry*%0A%0A` +
+                `*Name:* ${encodeURIComponent(name)}%0A` +
+                `*Phone:* ${encodeURIComponent(phone)}%0A` +
+                `*Email:* ${encodeURIComponent(email)}%0A%0A` +
+                `*Message:*%0A${encodeURIComponent(message)}`;
+            
+            // User feedback
+            alert('Redirecting you to WhatsApp to send your message...');
+            
+            // Open WhatsApp in new tab
+            window.open(`https://wa.me/264816835055?text=${whatsappMessage}`, '_blank');
+            
+            // Reset the form locally
+            this.reset();
+        });
+    </script>
+</body>
+</html>

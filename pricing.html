@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing 2025 | Pétros Biokinetics — Jean-Pierre Grobler</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: '#a7b5a2',
+                        sageDark: '#8a9985',
+                        warmBeige: '#f5f0e8',
+                        skyLight: '#e0f2fe',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+ <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .hero-nature {
+            background: linear-gradient(to bottom, rgba(245, 240, 232, 0.5), rgba(245, 240, 232, 0.8)), 
+                        url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-hover {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-hover:hover {
+            transform: translateY(-8px) scale(1.01);
+            background: rgba(255, 255, 255, 0.85);
+            box-shadow: 0 20px 40px -15px rgba(167, 181, 162, 0.3);
+        }
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0.5rem;
+            border-bottom: 1px solid rgba(167, 181, 162, 0.1);
+            transition: background 0.3s ease;
+        }
+        .price-row:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body class="bg-warmBeige text-slate-800 font-sans selection:bg-sage/30">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full z-50 px-4 py-4">
+        <nav class="max-w-7xl mx-auto glass rounded-2xl px-6 py-3 flex items-center justify-between shadow-sm">
+            <div class="flex items-center">
+                <a href="index.html">
+                    <img src="./public/logo.png" alt="Pétros Biokinetics" class="h-10 md:h-14 w-auto">
+                </a>
+            </div>
+            
+            <div class="hidden lg:flex items-center space-x-8 text-sm font-medium tracking-wide text-slate-600">
+                <a href="index.html" class="hover:text-sage transition-colors">Home</a>
+                <a href="what-is-biokinetics.html" class="hover:text-sage transition-colors">What is Biokinetics?</a>
+                <a href="conditions.html" class="hover:text-sage transition-colors">Conditions We Treat</a>
+                <a href="specialized.html" class="hover:text-sage transition-colors">Specialized Services</a>
+                <a href="pricing.html" class="text-sage font-bold">Pricing</a>
+                <a href="about.html" class="hover:text-sage transition-colors">About</a>
+                <a href="contact.html" class="hover:text-sage transition-colors">Contact</a>
+                <a href="faq.html" class="hover:text-sage transition-colors">FAQ</a>
+
+            </div>
+
+<div class="flex items-center gap-4">
+                <a href="booking.html" class="hidden sm:block bg-sage text-white px-6 py-2.5 rounded-xl text-sm font-semibold hover:bg-sageDark transition-all shadow-md">
+                    Book Now
+                </a>
+                <button id="menu-btn" class="md:hidden text-slate-600 p-1">
+                    <i data-lucide="menu" class="w-7 h-7"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-20 left-4 right-4 glass rounded-2xl p-6 shadow-xl flex flex-col space-y-4 text-center font-medium animate-in fade-in slide-in-from-top-4 duration-300">
+            <a href="index.html" class="py-2 border-b border-sage/10">Home</a>
+            <a href="what-is-biokinetics.html" class="py-2 border-b border-sage/10">What is Biokinetics?</a>
+            <a href="conditions.html" class="py-2 border-b border-sage/10">Conditions</a>
+            <a href="specialized.html" class="py-2 border-b border-sage/10">Specialized Services</a>
+            <a href="pricing.html" class="py-2 border-b border-sage/10 text-sage font-bold">Pricing</a>
+            <a href="about.html" class="py-2 border-b border-sage/10">About</a>
+            <a href="contact.html" class="py-2">Contact</a>
+            <a href="faq.html" class="py-2 border-b border-sage/10">FAQ</a>
+            <a href="contact.html" class="bg-sage text-white py-3 rounded-xl mt-2 font-bold">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+<section class="relative min-h-[55vh] flex items-center justify-center pt-32 pb-20 px-6 hero-nature">
+        <div class="relative z-10 max-w-4xl text-center" data-aos="fade-up">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-white/50 border border-white/20 text-[10px] font-bold uppercase tracking-[0.2em] text-sageDark mb-6">Rates Effective 01/01/2026</span>
+            <h1 class="font-serif text-5xl md:text-7xl text-slate-900 leading-tight mb-6">
+                Pricing & <span class="italic text-sageDark">Investment</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed font-light">
+                Professional clinical care structured for your recovery journey.
+            </p>
+        </div>
+    </section>
+
+    <!-- Evaluation Sections -->
+    <section class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Full Evaluation -->
+                <div class="glass p-10 rounded-[3rem] shadow-sm border-l-8 border-l-sage" data-aos="fade-right">
+                    <h2 class="font-serif text-3xl mb-8 flex items-center gap-3">
+                        <i data-lucide="clipboard-check" class="text-sage"></i> Full Patient Evaluation
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center pb-4 border-b border-slate-100">
+                            <span class="text-slate-600 font-medium">Ergological</span>
+                            <span class="font-serif text-2xl text-sageDark">N$ 800</span>
+                        </div>
+                        <div class="flex justify-between items-center pb-4 border-b border-slate-100">
+                            <span class="text-slate-600 font-medium">FWV</span>
+                            <span class="font-serif text-2xl text-sageDark">N$ 700</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600 font-medium">Body Stat</span>
+                            <span class="font-serif text-2xl text-sageDark">N$ 350</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Re-Evaluation -->
+                <div class="glass p-10 rounded-[3rem] shadow-sm border-l-8 border-l-skyLight" data-aos="fade-left">
+                    <h2 class="font-serif text-3xl mb-8 flex items-center gap-3">
+                        <i data-lucide="refresh-cw" class="text-blue-300"></i> Re-Evaluation
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center pb-4 border-b border-slate-100">
+                            <span class="text-slate-600 font-medium">Ergological</span>
+                            <span class="font-serif text-2xl text-sageDark">N$ 400</span>
+                        </div>
+                        <div class="flex justify-between items-center pb-4 border-b border-slate-100">
+                            <span class="text-slate-600 font-medium">FWV</span>
+                            <span class="font-serif text-2xl text-sageDark">N$ 350</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600 font-medium">Body Stat</span>
+                            <span class="font-serif text-2xl text-sageDark">N$ 200</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Monthly Packages -->
+    <section class="py-24 px-6 bg-white/40">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-serif text-4xl md:text-5xl text-slate-900 mb-4 italic">Monthly Rehabilitation Packages</h2>
+                <p class="text-sageDark font-medium mb-2 uppercase tracking-widest text-xs">Commitment to Consistency</p>
+                <div class="w-20 h-1 bg-sage/30 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Monthly Group Sessions -->
+                <div class="glass p-10 md:p-12 rounded-[3.5rem] glass-hover shadow-lg relative overflow-hidden" data-aos="fade-up">
+                    <div class="absolute -top-12 -right-12 w-48 h-48 bg-sage/5 rounded-full"></div>
+                    <h3 class="font-serif text-3xl mb-10 flex items-center gap-4 text-slate-900">
+                        <i data-lucide="users" class="text-sage"></i> Group Sessions
+                    </h3>
+                    
+                    <div class="space-y-1 mb-10">
+                        <div class="flex justify-between text-[10px] uppercase tracking-[0.2em] text-slate-400 mb-4 px-2">
+                            <span>Frequency</span>
+                            <div class="flex gap-12">
+                                <span>Pen/Student</span>
+                                <span>Adult</span>
+                            </div>
+                        </div>
+
+                        <div class="price-row">
+                            <span class="text-slate-600 font-light">1 session / week</span>
+                            <div class="flex gap-10 md:gap-14 font-serif text-xl text-sageDark">
+                                <span>N$ 450</span>
+                                <span>N$ 550</span>
+                            </div>
+                        </div>
+                        <div class="price-row">
+                            <span class="text-slate-600 font-light">2 sessions / week</span>
+                            <div class="flex gap-10 md:gap-14 font-serif text-xl text-sageDark">
+                                <span>N$ 900</span>
+                                <span>N$ 1000</span>
+                            </div>
+                        </div>
+                        <div class="price-row">
+                            <span class="text-slate-600 font-light">3 sessions / week</span>
+                            <div class="flex gap-10 md:gap-14 font-serif text-xl text-sageDark">
+                                <span>N$ 1100</span>
+                                <span>N$ 1200</span>
+                            </div>
+                        </div>
+                        <div class="price-row">
+                            <span class="text-slate-600 font-light">4 sessions / week</span>
+                            <div class="flex gap-10 md:gap-14 font-serif text-xl text-sageDark">
+                                <span>N$ 1300</span>
+                                <span>N$ 1400</span>
+                            </div>
+                        </div>
+                        <div class="price-row">
+                            <span class="text-slate-600 font-light">5 sessions / week</span>
+                            <div class="flex gap-10 md:gap-14 font-serif text-xl text-sageDark">
+                                <span>N$ 1500</span>
+                                <span>N$ 1600</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Single Session Styled Footer -->
+                    <div class="mt-8 pt-8 border-t border-slate-100/50">
+                        <div class="bg-sage/5 rounded-2xl p-6 text-center border border-sage/10">
+                            <p class="text-slate-500 italic text-sm font-light">
+                                Prefer a flexible approach? Single sessions are available at <br>
+                                <span class="not-italic font-serif text-xl text-sageDark mt-2 inline-block">
+                                    N$ 250 <span class="text-slate-300 font-sans text-sm mx-2">/</span> N$ 300
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Monthly One-on-One Sessions -->
+                <div class="glass p-10 md:p-12 rounded-[3.5rem] glass-hover shadow-lg relative overflow-hidden border-2 border-sage/20" data-aos="fade-up" data-aos-delay="150">
+                    <div class="absolute -top-12 -right-12 w-48 h-48 bg-skyLight/20 rounded-full"></div>
+                    <h3 class="font-serif text-3xl mb-10 flex items-center gap-4 text-slate-900">
+                        <i data-lucide="user" class="text-sage"></i> One-on-One Sessions
+                    </h3>
+                    
+                    <div class="space-y-1 mb-10">
+                        <div class="flex justify-between text-[10px] uppercase tracking-[0.2em] text-slate-400 mb-4 px-2">
+                            <span>Frequency</span>
+                            <div class="flex gap-12">
+                                <span>Pen/Student</span>
+                                <span>Adult</span>
+                            </div>
+                        </div>
+
+                        <div class="price-row">
+                            <span class="text-slate-600 font-light">1 session / week</span>
+                            <div class="flex gap-10 md:gap-14 font-serif text-xl text-sageDark">
+                                <span>N$ 800</span>
+                                <span>N$ 1000</span>
+                            </div>
+                        </div>
+                        <div class="price-row">
+                            <span class="text-slate-600 font-light">2 sessions / week</span>
+                            <div class="flex gap-10 md:gap-14 font-serif text-xl text-sageDark">
+                                <span>N$ 1200</span>
+                                <span>N$ 1600</span>
+                            </div>
+                        </div>
+                        <div class="price-row">
+                            <span class="text-slate-600 font-light">3 sessions / week</span>
+                            <div class="flex gap-10 md:gap-14 font-serif text-xl text-sageDark">
+                                <span>N$ 1600</span>
+                                <span>N$ 2000</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Single Session Styled Footer -->
+                    <div class="mt-8 pt-8 border-t border-slate-100/50">
+                        <div class="bg-skyLight/10 rounded-2xl p-6 text-center border border-skyLight/20">
+                            <p class="text-slate-500 italic text-sm font-light">
+                                Personalized clinical focus per session <br>
+                                <span class="not-italic font-serif text-xl text-slate-700 mt-2 inline-block">
+                                    N$ 400 <span class="text-slate-300 font-sans text-sm mx-2">/</span> N$ 600
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <p class="text-center mt-12 text-slate-400 text-xs italic" data-aos="fade-up">
+                * Upfront monthly payments required to secure your preferred booking slots.
+            </p>
+        </div>
+    </section>
+
+    <!-- Facility User Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass p-12 rounded-[3rem] text-center relative overflow-hidden" data-aos="fade-up">
+                <div class="absolute top-0 left-0 w-full h-1 bg-sage"></div>
+                <div class="w-16 h-16 bg-sage/10 rounded-2xl flex items-center justify-center mx-auto mb-8">
+                    <i data-lucide="dumbbell" class="w-8 h-8 text-sage"></i>
+                </div>
+                <h2 class="font-serif text-3xl mb-4">Facility User</h2>
+                <p class="text-slate-500 font-light mb-10 max-w-lg mx-auto">Independent use of rehabilitation equipment for active patients under clinical supervision.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-8 bg-white/40 rounded-[2rem] border border-white/60">
+                        <span class="text-xs uppercase tracking-widest text-slate-400 block mb-2">Per Session</span>
+                        <span class="font-serif text-4xl text-sageDark">N$ 200</span>
+                    </div>
+                    <div class="p-8 bg-white/40 rounded-[2rem] border border-white/60">
+                        <span class="text-xs uppercase tracking-widest text-slate-400 block mb-2">Per Month</span>
+                        <span class="font-serif text-4xl text-sageDark">N$ 600</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Medical Aid & Payment Info -->
+    <section class="py-24 px-6 bg-skyLight/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="space-y-8" data-aos="fade-right">
+                    <h3 class="font-serif text-3xl">Medical Aid & Billing</h3>
+                    <p class="text-slate-500 font-light leading-relaxed">
+                        Pétros Biokinetics is a medically recognized practice. Most Namibian medical aid schemes cover Biokinetics from savings or daily benefit pools.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="flex gap-4">
+                            <i data-lucide="shield-check" class="w-6 h-6 text-sage"></i>
+                            <span class="text-sm text-slate-600">Electronic claims submission</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <i data-lucide="file-text" class="w-6 h-6 text-sage"></i>
+                            <span class="text-sm text-slate-600">Detailed clinical invoicing</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass p-10 rounded-[2.5rem]" data-aos="fade-left">
+                    <h4 class="font-serif text-xl mb-6 flex items-center gap-3">
+                        <i data-lucide="credit-card" class="text-sage"></i> Payment Methods
+                    </h4>
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <span class="px-4 py-2 bg-white/60 rounded-full text-xs font-medium border border-slate-100">EFT / Bank Transfer</span>
+                        <span class="px-4 py-2 bg-white/60 rounded-full text-xs font-medium border border-slate-100">PayToday / Mobile Wallet</span>
+                    </div>
+                    <p class="text-xs text-slate-400 italic leading-relaxed">
+                        *A 24-hour cancellation policy applies. Please notify us in advance to avoid session charges.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-24 px-6 text-center">
+        <div class="max-w-3xl mx-auto" data-aos="zoom-in">
+            <h2 class="font-serif text-3xl md:text-5xl text-slate-900 mb-8 leading-tight">Ready to begin your <span class="italic text-sageDark">recovery?</span></h2>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="px-10 py-4 bg-sage text-white rounded-2xl font-semibold shadow-lg hover:bg-sageDark transition-all">Book Initial Assessment</a>
+                <a href="https://wa.me/yournumber" class="px-10 py-4 glass text-slate-700 rounded-2xl font-semibold hover:bg-white transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5 text-sage"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-white border-t border-slate-100 pt-24 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Branding -->
+                <div class="lg:col-span-1">
+                    <img src="./public/logo.png" alt="Pétros Biokinetics" class="h-14 mb-6">
+                    <p class="text-slate-500 font-light text-sm leading-relaxed mb-6">
+                        Pétros Biokinetics specializes in movement, health, and functional rehabilitation.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a 
+                            href="https://www.facebook.com/profile.php?id=61570341071678"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                             class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                            >
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                            </a>
+                        <a 
+                        href="https://www.instagram.com/petrosbiokinetics?igsh=M3U0emRpaTBlcXRw"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                         class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                        >
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a
+                        href="https://wa.me/264816835055?text=Hello%20I'd%20like%20to%20book%20an%20appointment%20with%20Petros%20Biokinetics."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Chat with us on WhatsApp"
+                         class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 hover:bg-sage hover:text-white transition-all"
+                        >
+                         <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h4 class="font-serif text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-500 text-sm font-light">
+                        <li><a href="index.html" class="hover:text-sage transition-colors">Home</a></li>
+                        <li><a href="what-is-biokinetics.html" class="hover:text-sage transition-colors">What is Biokinetics?</a></li>
+                        <li><a href="conditions.html" class="hover:text-sage transition-colors">Conditions We Treat</a></li>
+                        <li><a href="pricing.html" class="hover:text-sage transition-colors">Pricing</a></li>
+                        <li><a href="faq.html" class="hover:text-sage transition-colors">FAQs</a></li>
+                        <li><a href="about.html" class="hover:text-sage transition-colors">About</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="lg:col-span-2">
+                    <h4 class="font-serif text-lg mb-6">Get In Touch</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a 
+                                    href="https://www.google.com/maps/search/?api=1&query=Dr.+102+Libertina+Amathila+Avenue+Kramersdorf+Swakopmund+Namibia" 
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-slate-500 font-light text-sm hover:text-sage transition-colors"
+                                >
+                                    Dr. 102 Libertina Amathila Avenue,<br>
+                                    Kramersdorf, Swakopmund, Namibia
+                                </a>
+                            </div>
+                            <div class="flex gap-4">
+                                <i data-lucide="phone" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a href="tel:+264816835055" class="text-slate-500 font-light text-sm hover:text-sage transition-colors">+264 (0)81 683 5055</a>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <i data-lucide="mail" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <a href="mailto:petrosbiokinetics@gmail.com" class="text-slate-500 font-light text-sm hover:text-sage transition-colors">petrosbiokinetics@gmail.com</a>
+                            </div>
+                            <div class="flex gap-4">
+                                <i data-lucide="clock" class="w-5 h-5 text-sage flex-shrink-0"></i>
+                                <p class="text-slate-500 font-light text-sm">Mon — Fri: 06:00 – 18:00
+                                    <br>Closed between 12:00 – 13:00
+                                    <br>Sat: Closed
+                                    <br>Sun: Closed
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+                 <div class="pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-400 text-xs uppercase tracking-widest">&copy; 2024 Pétros Biokinetics. All Rights Reserved.</p>
+                <div class="flex gap-6 text-xs uppercase tracking-widest text-slate-400 font-medium">
+                    <a href="privacy.html" class="hover:text-sage transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-sage transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, easing: 'ease-out-quad' });
+        lucide.createIcons();
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        
+        // Close mobile menu when clicking on a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

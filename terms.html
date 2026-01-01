@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Items of Service | Pétros Biokinetics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: { 
+                extend: { 
+                    colors: { 
+                        sage: '#a7b5a2', 
+                        sageDark: '#8a9985', 
+                        warmBeige: '#f5f0e8',
+                        charcoal: '#333c3e'
+                    }, 
+                    fontFamily: { 
+                        sans: ['Inter', 'sans-serif'], 
+                        serif: ['Playfair Display', 'serif'] 
+                    } 
+                } 
+            }
+        }
+    </script>
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255, 255, 255, 0.4); }
+        .bg-mountain {
+            background: linear-gradient(rgba(245, 240, 232, 0.8), rgba(245, 240, 232, 0.8)), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-mountain text-slate-700 font-sans antialiased">
+    <!-- Navigation -->
+   <!-- Header -->
+<header class="fixed top-0 w-full z-50 px-4 py-4">
+    <nav class="max-w-7xl mx-auto glass rounded-2xl px-6 py-3 flex items-center justify-between shadow-sm">
+        <div class="flex items-center">
+            <a href="index.html">
+                <img src="./public/logo.png" alt="Pétros Biokinetics Logo" class="h-10 md:h-14 w-auto">
+            </a>
+        </div>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide text-slate-600">
+            <a href="index.html" class="hover:text-sage transition-colors">Home</a>
+            <a href="what-is-biokinetics.html" class="hover:text-sage transition-colors">What is Biokinetics?</a>
+            <a href="conditions.html" class="hover:text-sage transition-colors">Conditions We Treat</a>
+            <a href="specialized.html" class="hover:text-sage transition-colors">Specialized Services</a>
+            <a href="pricing.html" class="text-sage font-bold">Pricing</a>
+            <a href="about.html" class="hover:text-sage transition-colors">About</a>
+            <a href="contact.html" class="hover:text-sage transition-colors">Contact</a>
+            <a href="faq.html" class="hover:text-sage transition-colors">FAQ</a>
+        </div>
+
+        <!-- Right Actions -->
+<div class="flex items-center gap-4">
+                <a href="booking.html" class="hidden sm:block bg-sage text-white px-6 py-2.5 rounded-xl text-sm font-semibold hover:bg-sageDark transition-all shadow-md">
+                    Book Now
+                </a>
+                <button id="menu-btn" class="md:hidden text-slate-600 p-1">
+
+            <button id="menu-btn" class="md:hidden text-slate-600 p-1">
+                ☰
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+         class="hidden absolute top-20 left-4 right-4 glass rounded-2xl p-6 shadow-xl flex flex-col space-y-4 text-center font-medium md:hidden">
+        <a href="index.html" class="py-2 border-b border-sage/10">Home</a>
+        <a href="what-is-biokinetics.html" class="py-2 border-b border-sage/10">What is Biokinetics?</a>
+        <a href="conditions.html" class="py-2 border-b border-sage/10">Conditions We Treat</a>
+        <a href="specialized.html" class="py-2 border-b border-sage/10">Specialized Services</a>
+        <a href="pricing.html" class="py-2 border-b border-sage/10 font-bold text-sage">Pricing</a>
+        <a href="about.html" class="py-2 border-b border-sage/10">About</a>
+        <a href="contact.html" class="py-2 border-b border-sage/10">Contact</a>
+        <a href="faq.html" class="py-2">FAQ</a>
+
+        <a href="contact.html" class="bg-sage text-white py-3 rounded-xl mt-2">
+            Book Now
+        </a>
+    </div>
+</header>
+<script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+</script>
+
+
+    <main class="pt-40 pb-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-16">
+                <h1 class="font-serif text-4xl md:text-6xl text-charcoal mb-4 italic">Our Services & Fees</h1>
+                <p class="text-lg text-slate-600 font-light max-w-xl mx-auto">Transparent information about our clinical sessions, medical aid claims, and practice policies.</p>
+                <div class="w-16 h-1 bg-sage mx-auto mt-8 rounded-full"></div>
+            </div>
+
+            <div class="space-y-12">
+                <!-- 1. Session Types -->
+                <section class="glass p-8 md:p-12 rounded-[2.5rem] shadow-sm">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="bg-sage/20 text-sageDark w-10 h-10 rounded-full flex items-center justify-center font-serif text-xl">1</span>
+                        <h2 class="font-serif text-2xl text-charcoal">Session Types & Duration</h2>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="border-b border-sage/20 pb-4">
+                            <p class="font-medium text-charcoal">Initial Assessment</p>
+                            <p class="text-sm text-slate-500">Comprehensive evaluation & goal setting</p>
+                            <span class="text-sageDark text-xs font-semibold uppercase tracking-wider">60 – 90 Minutes</span>
+                        </div>
+                        <div class="border-b border-sage/20 pb-4">
+                            <p class="font-medium text-charcoal">Follow-up Session</p>
+                            <p class="text-sm text-slate-500">One-on-one rehabilitation therapy</p>
+                            <span class="text-sageDark text-xs font-semibold uppercase tracking-wider">45 – 60 Minutes</span>
+                        </div>
+                        <div class="border-b border-sage/20 pb-4">
+                            <p class="font-medium text-charcoal">Aquatherapy Session</p>
+                            <p class="text-sm text-slate-500">Hydro-based movement & recovery</p>
+                            <span class="text-sageDark text-xs font-semibold uppercase tracking-wider">45 Minutes</span>
+                        </div>
+                        <div class="border-b border-sage/20 pb-4">
+                            <p class="font-medium text-charcoal">Group Class</p>
+                            <p class="text-sm text-slate-500">Small-group functional movement</p>
+                            <span class="text-sageDark text-xs font-semibold uppercase tracking-wider">60 Minutes</span>
+                        </div>
+                        <div class="border-b border-sage/20 pb-4">
+                            <p class="font-medium text-charcoal">Virtual Consultation</p>
+                            <p class="text-sm text-slate-500">Remote coaching & home-program review</p>
+                            <span class="text-sageDark text-xs font-semibold uppercase tracking-wider">30 – 45 Minutes</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 2. Medical Aid Information -->
+                <section class="glass p-8 md:p-12 rounded-[2.5rem] shadow-sm">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="bg-sage/20 text-sageDark w-10 h-10 rounded-full flex items-center justify-center font-serif text-xl">2</span>
+                        <h2 class="font-serif text-2xl text-charcoal">Medical Aid Information</h2>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-1.5 bg-white/50 border border-sage/30 rounded-full text-xs font-medium text-slate-600 italic">NHP</span>
+                            <span class="px-4 py-1.5 bg-white/50 border border-sage/30 rounded-full text-xs font-medium text-slate-600 italic">NMC</span>
+                            <span class="px-4 py-1.5 bg-white/50 border border-sage/30 rounded-full text-xs font-medium text-slate-600 italic">NAMMED</span>
+                            <span class="px-4 py-1.5 bg-white/50 border border-sage/30 rounded-full text-xs font-medium text-slate-600 italic">RMA</span>
+                            <span class="px-4 py-1.5 bg-white/50 border border-sage/30 rounded-full text-xs font-medium text-slate-600 italic">Prosperity</span>
+                        </div>
+                        <div class="bg-red-50/50 p-4 rounded-xl border border-red-100">
+                            <p class="text-sm text-red-800"><strong class="font-semibold">Important Notice:</strong> We do NOT accept Heritage medical aid. Patients with <strong class="font-semibold">PSEMAS</strong> are required to pay upfront; a clinical invoice will be issued for you to claim back directly.</p>
+                        </div>
+                        <p class="text-sm text-slate-500 italic">While we provide all necessary ICD-10 codes, the patient remains primarily responsible for ensuring their benefits cover Biokinetics services.</p>
+                    </div>
+                </section>
+
+                <!-- 3. Practice Philosophy & Policies -->
+                <section class="glass p-8 md:p-12 rounded-[2.5rem] shadow-sm">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="bg-sage/20 text-sageDark w-10 h-10 rounded-full flex items-center justify-center font-serif text-xl">3</span>
+                        <h2 class="font-serif text-2xl text-charcoal">Commitments & Booking Policy</h2>
+                    </div>
+                    <div class="space-y-8 text-slate-600 font-light leading-relaxed">
+                        <div>
+                            <h4 class="font-semibold text-charcoal mb-2">Professional Standards</h4>
+                            <p>All sessions are conducted by registered Biokineticists focusing on clinical movement and orthopedic recovery. We prioritize your safety and require full disclosure of medical history to ensure an effective, risk-managed rehabilitation environment.</p>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div>
+                                <h4 class="font-semibold text-charcoal mb-2">Attendance & Cancellations</h4>
+                                <p>To maintain our standard of care, we require <strong>24 hours notice</strong> for cancellations. Late changes or "no-shows" will result in the full session fee being charged.</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-charcoal mb-2">Payment Terms</h4>
+                                <p>Payments are due at the time of service. Rehabilitation packages offer continuity of care and must be paid <strong>upfront</strong> to secure your recurring clinical slots.</p>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-400 text-center border-t border-slate-200 pt-6">Your privacy is paramount. All clinical data is handled with strict medical confidentiality and ethical integrity.</p>
+                    </div>
+                </section>
+
+                <!-- CTA -->
+                <div class="text-center py-12">
+                    <h3 class="font-serif text-3xl text-charcoal mb-8">Ready to start your recovery?</h3>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="booking.html" class="w-full sm:w-auto bg-sage hover:bg-sageDark text-white px-8 py-4 rounded-2xl font-semibold transition-all shadow-lg hover:shadow-xl">Book Assessment</a>
+                        <a href="contact.html" class="w-full sm:w-auto glass px-8 py-4 rounded-2xl font-semibold text-charcoal hover:bg-white/40 transition-all">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-12 px-6 border-t border-slate-200 glass">
+<div class="max-w-7xl mx-auto">
+    <div class="pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-slate-400 text-xs uppercase tracking-widest">
+            &copy; 2024 Pétros Biokinetics. All Rights Reserved.
+        </p>
+
+        <div class="flex gap-6 text-xs uppercase tracking-widest text-slate-400 font-medium">
+            <a href="privacy.html" class="hover:text-sage transition-colors">Privacy Policy</a>
+            <a href="terms.html" class="hover:text-sage transition-colors">Terms of Service</a>
+        </div>
+    </div>
+</div>
+    </footer>
+</body>
+</html>
